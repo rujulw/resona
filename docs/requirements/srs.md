@@ -116,3 +116,77 @@ without typing it exactly.
 as a listener, i want music i play more often to rank higher among equal matches, so that the
 result i want is usually first.
 - among equally good matches, more played and more recently played tracks come first
+
+### playlists
+
+#### US-COL-01 create a playlist instantly
+as a listener, i want a new playlist to open the moment i create it, so that i can start adding
+tracks right away.
+- the new, empty playlist opens immediately after creation
+- if saving fails, the playlist is removed and an error is shown
+
+#### US-COL-02 edit playlists
+as a listener, i want to rename, delete, and reorder playlists and add tracks from search, so that
+playlists stay the way i want them.
+- tracks reorder by drag and the order is saved
+- tracks can be added from search results and from track context menus
+
+### player
+
+#### US-PLR-01 turntable view
+as a listener, i want a full player view built around a spinning record, so that the track
+playing has the whole window.
+- the record label takes its colour from the current artwork
+- track details and the next few tracks stay visible next to the turntable
+
+#### US-PLR-02 handle the record
+as a listener, i want to hold the record to slow it down and drag it to scrub, so that the
+turntable works like one.
+- holding the record slows playback to a stop, and letting go brings it back up to speed
+- dragging the record moves playback forward or back and coasts briefly on release
+
+### analytics
+
+#### US-ANL-01 see what i play most
+as a listener, i want top tracks and artists for a chosen time window with play counts, so that i
+can see what i have been listening to.
+- windows: 7 days, 4 weeks, 6 months, all time; 4 weeks is the default
+- every row shows its play count
+
+#### US-ANL-02 keep older plays in view
+as a listener, i want music outside the chosen window to still appear below the in-window
+results, so that a short window never looks empty.
+- in-window results come first
+- older results follow under an "earlier" divider, visually quieter
+
+#### US-ANL-03 listening over time
+as a listener, i want a chart of minutes listened per day in the chosen window, so that i can see
+when i listen.
+
+#### US-ANL-04 bring my history with me
+as a listener, i want to import my spotify listening history export, so that stats and
+recommendations do not start from zero.
+- both the standard and the extended history formats import
+- plays for files not in the library are kept and linked once the file shows up
+
+### insights
+
+#### US-INS-01 better automatic next tracks
+as a listener, i want the automatic next track to be one i am likely to finish, so that i skip
+less when the queue runs out.
+- picks use my own play and skip history
+
+#### US-INS-02 see why a track was picked
+as a listener, i want a short reason next to an automatically picked track, so that the choice is
+not a mystery.
+- the reason is one line, e.g. "same era as your last three plays"
+
+#### US-INS-03 no guessing on unfamiliar music
+as a listener, i want resona to fall back to a simple rule when it knows too little about my
+taste for a track, so that picks never feel random.
+- when the model has too little data, the pick comes from the simple rule and the reason says so
+
+#### US-INS-04 only switch on what works
+as a listener, i want learned picks enabled only if they beat the simple rule on my own
+history, so that the feature earns its place.
+- learned picks are compared against the simple rule before they are enabled
