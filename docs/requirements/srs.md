@@ -190,3 +190,27 @@ taste for a track, so that picks never feel random.
 as a listener, i want learned picks enabled only if they beat the simple rule on my own
 history, so that the feature earns its place.
 - learned picks are compared against the simple rule before they are enabled
+
+## non-functional requirements
+
+| id | requirement | measure |
+|---|---|---|
+| NFR-01 | local-first | every feature except the artist photo lookup works with no network |
+| NFR-02 | network policy | only artist names, album titles, and musicbrainz ids leave the machine, and only after the lookup is turned on |
+| NFR-03 | pick latency | choosing the next track takes under 50 ms on a 20,000 track library |
+| NFR-04 | playback responsiveness | transport commands take effect within 100 ms; progress updates re-render only the progress bar and the player view |
+| NFR-05 | memory | under 300 MB resident during playback with 20,000 tracks; the insights learner never runs during playback |
+| NFR-06 | library scale | a 20,000 track library indexes fully; a launch with no file changes finishes reconciling in under 5 s |
+| NFR-07 | change detection | file changes appear in the app within 5 s while it is open |
+| NFR-08 | data safety | migrations never drop play history; missing files keep their history |
+| NFR-09 | platform | macOS 14 or later on apple silicon for v2.0.0 |
+| NFR-10 | accessibility | every control is reachable by keyboard and shows a visible focus state |
+| NFR-11 | reproducible evaluation | insights results are reproducible from a fixed seed and the exported data |
+
+## out of scope for v2.0.0
+
+- streaming services, accounts, and cloud sync
+- concept albums, related artists, genre pages, smart shuffle, and monthly mixes (planned for later 2.x releases)
+- equalizer, crossfade, and gapless playback
+- windows and linux builds, and signed or notarized builds
+- social and sharing features
