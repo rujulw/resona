@@ -6,3 +6,6 @@ __pycache__
 *.db
 .DS_Store
 coverage
+app/gen
+.pytest_cache
+.ruff_cache
