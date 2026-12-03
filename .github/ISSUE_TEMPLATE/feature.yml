@@ -1,0 +1,14 @@
+name: feature
+description: a new capability or a change to an existing one
+labels: ["type:impl"]
+body:
+  - type: textarea
+    attributes: { label: goal, description: what this does and why, in one or two sentences }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: design notes, description: data model or flow decided before code; add a diagram if it has real structure }
+  - type: textarea
+    attributes: { label: acceptance criteria, description: concrete, checkable statements, value: "- " }
+    validations: { required: true }
+  - type: input
+    attributes: { label: related stories, placeholder: US-LIB-02 }
