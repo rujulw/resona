@@ -1,0 +1,34 @@
+version: 2
+updates:
+  - package-ecosystem: cargo /
+    directory: 
+    target-branch: development
+    schedule: { interval: weekly, day: monday }
+    commit-message: { prefix: "[fix]" }
+    groups:
+      cargo /:
+        update-types: [minor, patch]
+  - package-ecosystem: npm /client
+    directory: 
+    target-branch: development
+    schedule: { interval: weekly, day: monday }
+    commit-message: { prefix: "[fix]" }
+    groups:
+      npm /client:
+        update-types: [minor, patch]
+  - package-ecosystem: uv /insights
+    directory: 
+    target-branch: development
+    schedule: { interval: weekly, day: monday }
+    commit-message: { prefix: "[fix]" }
+    groups:
+      uv /insights:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions /
+    directory: 
+    target-branch: development
+    schedule: { interval: weekly, day: monday }
+    commit-message: { prefix: "[fix]" }
+    groups:
+      github-actions /:
+        update-types: [minor, patch]
