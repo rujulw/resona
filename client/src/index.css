@@ -1,1 +1,58 @@
 @import "tailwindcss";
+@import "@fontsource-variable/geist";
+
+/* tokens: docs/design-system.md */
+@theme {
+  --color-canvas: #000000;
+  --color-raised: #0b0b0b;
+  --color-plinth: #161616;
+  --color-control: #1f1f1f;
+  --color-line: rgb(255 255 255 / 0.08);
+
+  --color-ink: #f2f2f2;
+  --color-ink-muted: #a3a3a3;
+  --color-ink-faint: #6b6b6b;
+
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --text-display: 2.5rem;
+  --text-display--line-height: 2.75rem;
+  --text-display--letter-spacing: -0.04em;
+  --text-title: 1.5rem;
+  --text-title--line-height: 1.875rem;
+  --text-title--letter-spacing: -0.03em;
+  --text-body: 0.875rem;
+  --text-body--line-height: 1.25rem;
+  --text-meta: 0.75rem;
+  --text-meta--line-height: 1rem;
+  --text-etched: 0.625rem;
+  --text-etched--line-height: 0.75rem;
+  --text-etched--letter-spacing: 0.35em;
+
+  --radius-hardware: 16px;
+  --radius-artwork: 6px;
+  --radius-row: 4px;
+}
+
+/* the accent follows the playing artwork; --accent-live is written at runtime */
+@theme inline {
+  --color-accent: var(--accent-live, #efe6d8);
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@utility etched {
+  font-size: var(--text-etched);
+  line-height: var(--text-etched--line-height);
+  letter-spacing: var(--text-etched--letter-spacing);
+  text-transform: uppercase;
+  color: var(--color-ink-faint);
+}
