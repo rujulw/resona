@@ -1,0 +1,17 @@
+name: bug
+description: something behaves differently from what it should
+labels: ["type:fix"]
+body:
+  - type: textarea
+    attributes: { label: problem, description: what is actually wrong }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: expected behavior }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: steps to reproduce, value: "1. " }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: possible cause, description: a hypothesis if there is one }
+  - type: input
+    attributes: { label: version, placeholder: v2.0.0-alpha.1 }
