@@ -1,5 +1,9 @@
 # resona
 
+[![ci](https://github.com/rujulw/resona/actions/workflows/ci.yml/badge.svg?branch=development)](https://github.com/rujulw/resona/actions/workflows/ci.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![platform: macOS 14+](https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey)
+
 a local-first music player for private libraries. tauri, rust, react, sqlite.
 
 v2 is in early development. there is nothing to run yet.
