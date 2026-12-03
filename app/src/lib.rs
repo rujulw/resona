@@ -1,3 +1,4 @@
+pub mod catalog;
 pub mod db;
 
 /// Starts the desktop app. Domain modules are registered here as they land.
